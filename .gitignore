@@ -1,0 +1,6 @@
+# Compiled Java bytecode (rebuilt from source, not committed)
+*.class
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
