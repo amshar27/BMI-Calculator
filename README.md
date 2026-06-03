@@ -51,7 +51,3 @@ Enter your height in cm
 Your BMI is 22.86
 You are normal. Continue to eat healthily
 ```
-
-## Author
-
-amshar27
