@@ -1,5 +1,7 @@
 # BMI Calculator
 
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+
 A simple command-line **Body Mass Index (BMI) calculator** written in Java.
 
 It can measure BMI for one or more people, rounds the result to 2 decimal
